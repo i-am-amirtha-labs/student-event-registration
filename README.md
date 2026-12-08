@@ -65,7 +65,7 @@ student-event-registration/
 This project helped me understand HTML form elements, CSS styling, JavaScript event handling, basic form validation, and GitHub project hosting.
 
 ## 👩‍💻 Author
-  AMIRTHA LAKSHMI V
+  AMIRTHA LAKSHMI V -
   B.TECH COMPUTER SCIENECE AND BUSINESS SYSTEMS(CSBS)
   RAMCO INSTITUTE OF TECHNOLOGY
 ---
